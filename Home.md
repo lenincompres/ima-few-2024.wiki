@@ -1,17 +1,17 @@
 ## Get caught up on all your learning logs (assignments)
 
-* Toby
-* Andy
-* Vlera
-* Sejal
-* Luka
-* Ava
-* Haeden
-* Harry
-* Nory
-* Regina
-* Ruby
-* Ann
-* Haley
-* Yiqi
-* Claire
+* [Toby](https://github.com/lenincompres/ima-few-2024/wiki/Toby)
+* [Andy](https://github.com/lenincompres/ima-few-2024/wiki/Andy)
+* [Vlera](https://github.com/lenincompres/ima-few-2024/wiki/Vlera)
+* [Sejal](https://github.com/lenincompres/ima-few-2024/wiki/Sejal)
+* [Luka](https://github.com/lenincompres/ima-few-2024/wiki/Luka)
+* [Ava](https://github.com/lenincompres/ima-few-2024/wiki/Ava)
+* [Haeden](https://github.com/lenincompres/ima-few-2024/wiki/Haeden)
+* [Harry](https://github.com/lenincompres/ima-few-2024/wiki/Harry)
+* [Nory](https://github.com/lenincompres/ima-few-2024/wiki/Nory)
+* [Regina](https://github.com/lenincompres/ima-few-2024/wiki/Regina)
+* [Ruby](https://github.com/lenincompres/ima-few-2024/wiki/Ruby)
+* [Ann](https://github.com/lenincompres/ima-few-2024/wiki/Ann)
+* [Haley](https://github.com/lenincompres/ima-few-2024/wiki/Haley)
+* [Yiqi](https://github.com/lenincompres/ima-few-2024/wiki/Yiqi)
+* [Claire](https://github.com/lenincompres/ima-few-2024/wiki/Claire)
