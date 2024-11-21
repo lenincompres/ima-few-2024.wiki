@@ -1,0 +1,15 @@
+## Links to my learning logs:
+
+* [Week 1](http://...)
+* [Week 2](http://...)
+* [Week 3](http://...)
+* [Week 4](http://...)
+* [Week 5](http://...)
+* [Week 6](http://...)
+* [Week 7](http://...)
+* [Week 8](http://...)
+* [Week 9](http://...)
+* [Week 10](http://...)
+* [Week 11](http://...)
+* [Week 12](http://...)
+* [Week 13](http://...)
