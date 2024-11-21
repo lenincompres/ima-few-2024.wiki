@@ -1,6 +1,6 @@
 ## Links to my learning logs:
 
-* [Week 1](http://...)
+* [Week 1](https://wakeful-skunk-734.notion.site/Week-1-93d08f69fba74a7f8520500952dc4fe9?pvs=4)
 * Week 2
 * Week 2
 * Week 3
