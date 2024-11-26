@@ -1,6 +1,6 @@
 ## Links to my learning logs:
 
-* [Week 1](http://...)
+* [Week 1](https://docs.google.com/document/d/1LnVCQfjKaj51d8FILnoc9GkTJAheGNNtRnssUCs_9lM/edit?usp=sharing)
 * Week 2
 * Week 2
 * Week 3
