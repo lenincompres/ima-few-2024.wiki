@@ -1,16 +1,15 @@
 ## Links to my learning logs:
 
-* [Week 1](http://...)
-* Week 2
-* Week 2
-* Week 3
-* Week 4
-* Week 5
-* Week 6
-* Week 7
-* Week 8
-* Week 9
-* Week 10
-* Week 11
-* Week 12
-* Week 13
+* [Week 1](https://extreme-paneer-390.notion.site/Class-01-cde10b3d44dc40419f592c47b712d080?pvs=4)
+* [Week 2](https://extreme-paneer-390.notion.site/Class-02-1059228bd4af80269171dde070ac65cd?pvs=4)
+* [Week 3](https://extreme-paneer-390.notion.site/Class-03-10d9228bd4af8017bf7ef0bab918a93b?pvs=4)
+* [Week 4](https://extreme-paneer-390.notion.site/Class-04-1109228bd4af808ab0a4de6087b94698?pvs=4)
+* [Week 5](https://extreme-paneer-390.notion.site/Class-05-Midterm-Project-11b9228bd4af80249014c290245afa21?pvs=4)
+* [Week 6](https://extreme-paneer-390.notion.site/Class-06-11b9228bd4af809e84f5debd42e05a63?pvs=4)
+* [Week 7](https://extreme-paneer-390.notion.site/Class-07-1289228bd4af80b4b319e720f6dc757b?pvs=4)
+* [Week 8](https://extreme-paneer-390.notion.site/Class-08-1299228bd4af8044b69bc2349225e1ca?pvs=4)
+* [Week 9](https://extreme-paneer-390.notion.site/Class-09-1369228bd4af807e808ae94b4deb75b0?pvs=4)
+* [Week 10](https://extreme-paneer-390.notion.site/Class-10-13b9228bd4af80169852e8b0f5c54df9?pvs=4)
+* [Week 11](https://extreme-paneer-390.notion.site/Class-11-1449228bd4af80f692eadc0247f813a5?pvs=4)
+* [Week 12](https://extreme-paneer-390.notion.site/Class-12-14b9228bd4af8085ac17f537011a246a?pvs=4)
+* [Week 13]()
