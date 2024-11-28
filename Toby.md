@@ -1,16 +1,3 @@
 ## Links to my learning logs:
 
-* [Week 1](http://...)
-* Week 2
-* Week 2
-* Week 3
-* Week 4
-* Week 5
-* Week 6
-* Week 7
-* Week 8
-* Week 9
-* Week 10
-* Week 11
-* Week 12
-* Week 13
+* [All Learning Logs](https://yummy-help-cc2.notion.site/Front-End-Web-Learning-Log-dfa4957b282449f79ada3074ec39c40e?pvs=4)
