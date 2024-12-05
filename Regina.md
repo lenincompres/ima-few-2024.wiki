@@ -10,6 +10,6 @@
 * [Week 8](https://www.notion.so/week8-12d6cdb29a1e8076a7cfd1b60198fa63)
 * [Week 9](https://www.notion.so/week9-1376cdb29a1e80fbb835c133a982ccd0)
 * [Week 10](https://www.notion.so/week10-13b6cdb29a1e80fbadc6dd81346cf77f)
-* Week 11
+* [Week 11](https://www.notion.so/week11-1536cdb29a1e80d08792f98eba5c7330)
 * Week 12
 * Week 13
