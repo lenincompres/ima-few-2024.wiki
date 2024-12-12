@@ -1,6 +1,6 @@
 ## Links to my learning logs:
 
-* [Week 1](http://...)
+* [Week 1](https://www.notion.so/Week-1-Nory-s-Blog-4cc3f64eac63495c89c93f591aea25ae)
 * Week 2
 * Week 2
 * Week 3
