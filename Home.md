@@ -15,4 +15,4 @@
 * [Haley](https://github.com/lenincompres/ima-few-2024/wiki/Haley)
 * [Yiqi](https://github.com/lenincompres/ima-few-2024/wiki/Yiqi)
 * [Claire](https://github.com/lenincompres/ima-few-2024/wiki/Claire)
-* [Zachary](https://github.com/lenincompres/ima-few-2024/wiki/Claire)
+* [Zachary](https://github.com/lenincompres/ima-few-2024/wiki/Zachary)
