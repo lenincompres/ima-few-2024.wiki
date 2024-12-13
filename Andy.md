@@ -1,16 +1,16 @@
 ## Links to my learning logs:
 
 * [Week 1](https://docs.google.com/document/d/1nxu7ElNOLVcwqHvuXv7wZB5-UkQRdbGEqxFXWoi3NVg/edit?usp=sharing)
-* Week 2
-* Week 2
-* Week 3
-* Week 4
-* Week 5
-* Week 6
-* Week 7
-* Week 8
-* Week 9
-* Week 10
-* Week 11
-* Week 12
-* Week 13
+* [Week 2](https://docs.google.com/document/d/1Rvjcdy2ZebQ8TfiLntkNysgViq7OkWUL2D2TbDra3yY/edit?usp=sharing)
+* [Week 3](https://docs.google.com/document/d/16K7Jf3B_mgEG6eWoQ2BiTVhm_nLtoDJmOxgmQ7T30G0/edit?usp=sharing)
+* [Week 4](https://docs.google.com/document/d/1_QBeIADaJH0x01_pNlIl3EsnfsCzdxcnSFrhEt9gJb4/edit?usp=sharing)
+* [Week 5](https://docs.google.com/document/d/15rW8r7vErF353acGm_-Jy3mXvexZFYJRCrgZugnMYgk/edit?usp=sharing)
+* [Week 6](https://docs.google.com/document/d/1XO-EkbVHc_CD9bAS5tIVQ1hEtamfEdq2N0OCaA161TA/edit?usp=sharing)
+* [Week 7](https://docs.google.com/document/d/1VexMJRa-2Iap5CPxFZwziyiAAH-XOFMZj5CMaz0n9hg/edit?usp=sharing)
+* [Week 8](https://docs.google.com/document/d/1tYZaIG9GQpvqJRqTKooBUVmjbzaCXPMKYNwWCkGUC1c/edit?usp=sharing)
+* [Week 9](https://docs.google.com/document/d/1W7f5thypCSDJ_HRFnFZV2b2LcH_GqQBGkbpXkYq6fK8/edit?usp=sharing)
+* [Week 10](https://docs.google.com/document/d/1-N6Pk3Dks3S6OmRmTlxFmCqVjDeR5SRIVvahvGkUfYw/edit?usp=sharing)
+* [Week 11]()
+* [Week 12]()
+* [Week 13]()
+* [Final Project](https://i6.cims.nyu.edu/~zq2192/final%20copy/index.html)
