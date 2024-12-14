@@ -6,10 +6,10 @@
 * [Week 4](https://docs.google.com/document/d/1H--jkKgiXVmDU79cQhfi5MHdtt65bTeUbVSROh28cL4/edit?tab=t.0)
 * [Week 5](https://docs.google.com/document/d/1HybkilJ2-jtQ6QMLxfz7GYzHA_gqbRsm58D-D-304GU/edit?tab=t.0)
 * [Week 6](https://docs.google.com/document/d/110d86SUIplP4U9jHed4PBRduak9UsAceZ4LqV_JJLbE/edit?tab=t.0)
-* Week 7
-* Week 8
-* Week 9
-* Week 10
-* Week 11
-* Week 12
-* Week 13
+* [Week 7](https://docs.google.com/document/d/1fp7zdSAwgdGKbJ9sjyorHaOJ1Nl00lKKWfyvYc9WRl8/edit?tab=t.0)
+* [Week 8](https://docs.google.com/document/d/1zB7UMM7kuJQf9En0j9YV_WQPFYihfUDdunMw_Pl7NZ0/edit?tab=t.0)
+* [Week 9](https://docs.google.com/document/d/1ShloEnjzDMwoqxFJDROFIp6EqQ8Tg9gla-JpOgqC9Us/edit?tab=t.0)
+* [Week 10](https://docs.google.com/document/d/1b0mbvFL87r3Y7Fa032BRpn0DyoMtF8jLosmkKElnaUA/edit?tab=t.0)
+* [Week 11](https://docs.google.com/document/d/13yeCi9Dy35e7LZho0xnVJzY9pfLBld63jw0nHrTETjY/edit?tab=t.0)
+* [Week 12]()
+* [Week 13](https://htmlpreview.github.io/?https://github.com/noryli/Front-End-Web/blob/09c5631586eab71be15b0420a2bcd3c06cf21376/Front-end%20web%20Final%20Project/index.html)
