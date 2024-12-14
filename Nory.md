@@ -11,5 +11,5 @@
 * [Week 9](https://docs.google.com/document/d/1ShloEnjzDMwoqxFJDROFIp6EqQ8Tg9gla-JpOgqC9Us/edit?tab=t.0)
 * [Week 10](https://docs.google.com/document/d/1b0mbvFL87r3Y7Fa032BRpn0DyoMtF8jLosmkKElnaUA/edit?tab=t.0)
 * [Week 11](https://docs.google.com/document/d/13yeCi9Dy35e7LZho0xnVJzY9pfLBld63jw0nHrTETjY/edit?tab=t.0)
-* [Week 12]()
+* [Week 12](https://docs.google.com/document/d/13xfuOMNBgOyW10CR8LxKqOOtf7gdYgcmIywmGZRxBV8/edit?tab=t.0)
 * [Week 13](https://htmlpreview.github.io/?https://github.com/noryli/Front-End-Web/blob/09c5631586eab71be15b0420a2bcd3c06cf21376/Front-end%20web%20Final%20Project/index.html)
