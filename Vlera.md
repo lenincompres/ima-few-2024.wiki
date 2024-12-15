@@ -1,16 +1,3 @@
-## Links to my learning logs:
+## Link to my learning log:
 
-* [Week 1](http://...)
-* Week 2
-* Week 2
-* Week 3
-* Week 4
-* Week 5
-* Week 6
-* Week 7
-* Week 8
-* Week 9
-* Week 10
-* Week 11
-* Week 12
-* Week 13
+* [Vlera - Learning Log](https://docs.google.com/document/d/1QN078STxtG7QmmKXrs9QX2j1X8nx292O3UTd2dJ-I7Y/edit?usp=sharing)
