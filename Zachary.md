@@ -1,16 +1,15 @@
 ## Links to my learning logs:
 
-* [Week 1](http://...)
-* Week 2
-* Week 2
-* Week 3
-* Week 4
-* Week 5
-* Week 6
-* Week 7
-* Week 8
-* Week 9
-* Week 10
-* Week 11
-* Week 12
-* Week 13
+* [Week 1](https://www.notion.so/Week-1-15d4f17e0005807987bfe149a71362e8?pvs=4)
+* [Week 2](https://www.notion.so/Week-2-15d4f17e0005807099bdf4132f02d273?pvs=4)
+* [Week 3](https://www.notion.so/Week-3-15d4f17e000580319195db7d662ec26d?pvs=4)
+* [Week 4](https://www.notion.so/Week-4-15d4f17e0005809c9999efd1fa9f1b66?pvs=4)
+* [Week 5](https://www.notion.so/Week-5-15d4f17e00058020afaedce1d3a7a6fc?pvs=4)
+* [Week 6](https://www.notion.so/Week-6-15d4f17e00058066878dec37817d52bb?pvs=4)
+* [Week 7](https://www.notion.so/Week-7-15d4f17e000580b093a7d0f5824229c7?pvs=4)
+* [Week 8](https://www.notion.so/Week-8-15d4f17e000580549e57e9f652233938?pvs=4)
+* [Week 9](https://www.notion.so/Week-9-15d4f17e000580b6bd38d746871ea047?pvs=4)
+* [Week 10](https://www.notion.so/Week-10-15d4f17e000580b8a773f1b59e70d424?pvs=4)
+* [Week 11](https://www.notion.so/Week-11-15d4f17e000580598a07f99b8a4c1886?pvs=4)
+* [Week 12](https://www.notion.so/Week-12-15d4f17e000580c9a9bade8fd1660265?pvs=4)
+* [Week 13](https://www.notion.so/Week-13-15d4f17e000580e1a2abd5fb2ef3aaa6?pvs=4)
